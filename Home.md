@@ -21,8 +21,11 @@ UK Telecom Distribution (UKTD), Aims to innovate and lead in the virtual SIM and
 
 ## # **Key Features**
 Virtual market dominance in wholesale SIM and eSIMs segment
+
 Helps businesses eliminate or significantly reduce losses associated with traditional SIM distribution
+
 Sold millions of SIM cards and eSIMs to customers around the world and introduced innovative distribution systems
+
 Focus on building efficient distribution systems that eliminate the need for physical delivery or packaging
 
 **## How to Choose the Right Tracker SIM Card**
